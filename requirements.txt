@@ -130,7 +130,7 @@ objsize==0.6.1
 olefile==0.44
 openpyxl==2.4.5
 opt-einsum==3.3.0
-orjson==3.9.10
+orjson==3.13.0
 osqp==0.6.2.post5
 packaging==23.2
 palettable==3.1.1
